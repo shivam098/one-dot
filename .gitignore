@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+
+# Dist & local keys
+dist/
+*.conf
+*.mobileconfig
+
+# Go
+core-go/bin/
+core-go/onedot-engine
+
+# Apple / Swift / Xcode
+apple/.build/
+apple/.swiftpm/
+apple/.derivedData/
+apple/build/
+apple/*.xcodeproj/xcuserdata/
+apple/*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/build/
+android/app/build/
+android/.idea/

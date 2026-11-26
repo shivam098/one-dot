@@ -1,0 +1,849 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00DAB97B71B0C840B2FE9B40 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B27E76DE30048DA9313C94F0 /* NetworkExtension.framework */; };
+		03E1AF84C813E86874C912C7 /* LocalDPIProxyServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31FEDEC39854FC228E89EEB8 /* LocalDPIProxyServer.swift */; };
+		073CF7ABCCD9F50B0AE9DAFA /* OneDotCore_iOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */; };
+		0741A044D94F23DA8ECBD0A1 /* OneDotIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F56805054523DF5A0932D33 /* OneDotIOSApp.swift */; };
+		09BBF492DBAA0BECC64B2803 /* MacEngineViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2450342088B5A7F5E9B728 /* MacEngineViewModel.swift */; };
+		1365966500193F970D8AF0D9 /* OneDotCore_iOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */; };
+		1B65FA26DA4346EBC43BF149 /* OneDotCore_macOS.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = ED204AB8C15FE8B50B05DEE8 /* OneDotCore_macOS.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		276ACBE208B923FA5E88FBAA /* OneDotMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3135486702B5A5E1392FA8B4 /* OneDotMacApp.swift */; };
+		37DE1F8F85EF43DCD7B58764 /* OneDotCore_iOS.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		38A6A3F6269DF3DB61F54733 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B27E76DE30048DA9313C94F0 /* NetworkExtension.framework */; };
+		3C6E5C5AACB2A8DB401D7A60 /* CloudflareServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF46A2F5DB0DD13F18B2EDF0 /* CloudflareServices.swift */; };
+		4D92A59B228F031B5D3B417B /* OneSwitchUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD81D896D03E7589199FE54 /* OneSwitchUI.swift */; };
+		59FA3D16855F38020D64BEA0 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 1F5D78072485A0610E3B8A60 /* AppIcon.icns */; };
+		66DB2114F652E9C0F6595584 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EC0FD7604A4AEBD98F2FC36 /* PacketTunnelProvider.swift */; };
+		6C193CE81E35DA20C7D0FC20 /* OneDotPacketTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 47B178A21696461D207D6C77 /* OneDotPacketTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8547D2290A35D4C02EAE2B39 /* CloudflareServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF46A2F5DB0DD13F18B2EDF0 /* CloudflareServices.swift */; };
+		951E0975EB2878515A08B811 /* OneDotCore_macOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ED204AB8C15FE8B50B05DEE8 /* OneDotCore_macOS.framework */; };
+		9B2A6BAB7C41421B04AA18D0 /* TLSClientHelloSplitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 923C9FE60561F32EF2C14F69 /* TLSClientHelloSplitter.swift */; };
+		AE1DD9A30FBFB33A3E72F603 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 254F204D0A1083A15C064EEC /* Models.swift */; };
+		BF750248E6BD3C8DBD345B49 /* OneSwitchUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD81D896D03E7589199FE54 /* OneSwitchUI.swift */; };
+		DAA8B9D1341D1960F3A171D9 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 254F204D0A1083A15C064EEC /* Models.swift */; };
+		DC9E748FDC33D3FEFBD71AB2 /* TLSClientHelloSplitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 923C9FE60561F32EF2C14F69 /* TLSClientHelloSplitter.swift */; };
+		FF4B6495990B5AC42E743326 /* LocalDPIProxyServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31FEDEC39854FC228E89EEB8 /* LocalDPIProxyServer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		047D5721ED4C6C746EF2F261 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4141B91BF3074A8E8A96D6C8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E5C14CD193304DE22C899DC6;
+			remoteInfo = OneDotCore_iOS;
+		};
+		0E721810DB7B3CF8BC0EB8E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4141B91BF3074A8E8A96D6C8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F3FE6FE9EA33DCB08D215635;
+			remoteInfo = OneDotCore_macOS;
+		};
+		21DCA88CE7F2CC6FC1B80660 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4141B91BF3074A8E8A96D6C8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E5C14CD193304DE22C899DC6;
+			remoteInfo = OneDotCore_iOS;
+		};
+		980E13C8846BC00B031CB693 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4141B91BF3074A8E8A96D6C8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 03451CBC225DBD04CBB5CB58;
+			remoteInfo = OneDotPacketTunnel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		448AE403D99406C2906AEF2E /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				1B65FA26DA4346EBC43BF149 /* OneDotCore_macOS.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8407A251BDC831FA875D01DA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6C193CE81E35DA20C7D0FC20 /* OneDotPacketTunnel.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4A64DA56922D6ECFCC4EF33 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				37DE1F8F85EF43DCD7B58764 /* OneDotCore_iOS.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1F5D78072485A0610E3B8A60 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		254F204D0A1083A15C064EEC /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		2EC0FD7604A4AEBD98F2FC36 /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		3135486702B5A5E1392FA8B4 /* OneDotMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneDotMacApp.swift; sourceTree = "<group>"; };
+		31FEDEC39854FC228E89EEB8 /* LocalDPIProxyServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDPIProxyServer.swift; sourceTree = "<group>"; };
+		47B178A21696461D207D6C77 /* OneDotPacketTunnel.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = OneDotPacketTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C2450342088B5A7F5E9B728 /* MacEngineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacEngineViewModel.swift; sourceTree = "<group>"; };
+		5F56805054523DF5A0932D33 /* OneDotIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneDotIOSApp.swift; sourceTree = "<group>"; };
+		72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = OneDotCore_iOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		83CE7A0D64C2C6F2D41CD27B /* OneDotMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OneDotMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		923C9FE60561F32EF2C14F69 /* TLSClientHelloSplitter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSClientHelloSplitter.swift; sourceTree = "<group>"; };
+		B27E76DE30048DA9313C94F0 /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
+		BF46A2F5DB0DD13F18B2EDF0 /* CloudflareServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudflareServices.swift; sourceTree = "<group>"; };
+		CCD81D896D03E7589199FE54 /* OneSwitchUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneSwitchUI.swift; sourceTree = "<group>"; };
+		D73EA94EA0CB5F8D08FB1100 /* OneDot.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = OneDot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED204AB8C15FE8B50B05DEE8 /* OneDotCore_macOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = OneDotCore_macOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2AA24841FF393D3B4B406A12 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				951E0975EB2878515A08B811 /* OneDotCore_macOS.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		627BDB48B36388DA44FCC099 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				073CF7ABCCD9F50B0AE9DAFA /* OneDotCore_iOS.framework in Frameworks */,
+				00DAB97B71B0C840B2FE9B40 /* NetworkExtension.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DF9EC08FF5214FEFA76A994 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1365966500193F970D8AF0D9 /* OneDotCore_iOS.framework in Frameworks */,
+				38A6A3F6269DF3DB61F54733 /* NetworkExtension.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A76C2051DCDBDE0D5100D88 /* OneDotPacketTunnel */ = {
+			isa = PBXGroup;
+			children = (
+				2EC0FD7604A4AEBD98F2FC36 /* PacketTunnelProvider.swift */,
+			);
+			name = OneDotPacketTunnel;
+			path = Sources/OneDotPacketTunnel;
+			sourceTree = "<group>";
+		};
+		6A25AB1A044F2CD35F23F806 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D73EA94EA0CB5F8D08FB1100 /* OneDot.app */,
+				72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */,
+				ED204AB8C15FE8B50B05DEE8 /* OneDotCore_macOS.framework */,
+				83CE7A0D64C2C6F2D41CD27B /* OneDotMac.app */,
+				47B178A21696461D207D6C77 /* OneDotPacketTunnel.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6B83ADD62F05A8B278619367 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B27E76DE30048DA9313C94F0 /* NetworkExtension.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		80E9FA0C3D4CCB989E1E2AD2 /* OneDotCore */ = {
+			isa = PBXGroup;
+			children = (
+				BF46A2F5DB0DD13F18B2EDF0 /* CloudflareServices.swift */,
+				31FEDEC39854FC228E89EEB8 /* LocalDPIProxyServer.swift */,
+				254F204D0A1083A15C064EEC /* Models.swift */,
+				CCD81D896D03E7589199FE54 /* OneSwitchUI.swift */,
+				923C9FE60561F32EF2C14F69 /* TLSClientHelloSplitter.swift */,
+			);
+			name = OneDotCore;
+			path = Sources/OneDotCore;
+			sourceTree = "<group>";
+		};
+		A14AFB329FA83768EDE4EDA0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1F5D78072485A0610E3B8A60 /* AppIcon.icns */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B0795C9ABDEA4F9DFA71A290 = {
+			isa = PBXGroup;
+			children = (
+				80E9FA0C3D4CCB989E1E2AD2 /* OneDotCore */,
+				E7942F1C84F48557CE30E112 /* OneDotIOS */,
+				EF8DA0A29F36DFB998BBA5DB /* OneDotMac */,
+				0A76C2051DCDBDE0D5100D88 /* OneDotPacketTunnel */,
+				A14AFB329FA83768EDE4EDA0 /* Resources */,
+				6B83ADD62F05A8B278619367 /* Frameworks */,
+				6A25AB1A044F2CD35F23F806 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E7942F1C84F48557CE30E112 /* OneDotIOS */ = {
+			isa = PBXGroup;
+			children = (
+				5F56805054523DF5A0932D33 /* OneDotIOSApp.swift */,
+			);
+			name = OneDotIOS;
+			path = Sources/OneDotIOS;
+			sourceTree = "<group>";
+		};
+		EF8DA0A29F36DFB998BBA5DB /* OneDotMac */ = {
+			isa = PBXGroup;
+			children = (
+				4C2450342088B5A7F5E9B728 /* MacEngineViewModel.swift */,
+				3135486702B5A5E1392FA8B4 /* OneDotMacApp.swift */,
+			);
+			name = OneDotMac;
+			path = Sources/OneDotMac;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		03451CBC225DBD04CBB5CB58 /* OneDotPacketTunnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A30F84F7116C85690FAE2AA5 /* Build configuration list for PBXNativeTarget "OneDotPacketTunnel" */;
+			buildPhases = (
+				8D94171827F672FC2B4DFCD7 /* Sources */,
+				627BDB48B36388DA44FCC099 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB9C2C9811A001331C5BA772 /* PBXTargetDependency */,
+			);
+			name = OneDotPacketTunnel;
+			packageProductDependencies = (
+			);
+			productName = OneDotPacketTunnel;
+			productReference = 47B178A21696461D207D6C77 /* OneDotPacketTunnel.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		62D3F1846EEFA609AE500A94 /* OneDotMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C1E0DD07525DACCF70D6251 /* Build configuration list for PBXNativeTarget "OneDotMac" */;
+			buildPhases = (
+				2D49099F89F87BE9074B3811 /* Sources */,
+				045AB3CCB7A16E1C61ED407C /* Resources */,
+				2AA24841FF393D3B4B406A12 /* Frameworks */,
+				448AE403D99406C2906AEF2E /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E756E1036E7E122E3654165D /* PBXTargetDependency */,
+			);
+			name = OneDotMac;
+			packageProductDependencies = (
+			);
+			productName = OneDotMac;
+			productReference = 83CE7A0D64C2C6F2D41CD27B /* OneDotMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C02417A2AB649691E852F0BA /* OneDotIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF891E27D535976339B84D4F /* Build configuration list for PBXNativeTarget "OneDotIOS" */;
+			buildPhases = (
+				1055FDCE32703A654FDED191 /* Sources */,
+				8DF9EC08FF5214FEFA76A994 /* Frameworks */,
+				8407A251BDC831FA875D01DA /* Embed Foundation Extensions */,
+				C4A64DA56922D6ECFCC4EF33 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7F4479DAC839408D4300F63F /* PBXTargetDependency */,
+				6C0CFF58B8205470D8862C24 /* PBXTargetDependency */,
+			);
+			name = OneDotIOS;
+			packageProductDependencies = (
+			);
+			productName = OneDotIOS;
+			productReference = D73EA94EA0CB5F8D08FB1100 /* OneDot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E5C14CD193304DE22C899DC6 /* OneDotCore_iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DAB1A4447FA0ECAA7A3581E8 /* Build configuration list for PBXNativeTarget "OneDotCore_iOS" */;
+			buildPhases = (
+				C1F6BCB3DB0FA620219F7429 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OneDotCore_iOS;
+			packageProductDependencies = (
+			);
+			productName = OneDotCore_iOS;
+			productReference = 72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F3FE6FE9EA33DCB08D215635 /* OneDotCore_macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0C5D98C2C58D0C8DB7B797E1 /* Build configuration list for PBXNativeTarget "OneDotCore_macOS" */;
+			buildPhases = (
+				D1A1B065F17CCF7C21D9F8F7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OneDotCore_macOS;
+			packageProductDependencies = (
+			);
+			productName = OneDotCore_macOS;
+			productReference = ED204AB8C15FE8B50B05DEE8 /* OneDotCore_macOS.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4141B91BF3074A8E8A96D6C8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					03451CBC225DBD04CBB5CB58 = {
+						ProvisioningStyle = Automatic;
+					};
+					62D3F1846EEFA609AE500A94 = {
+						ProvisioningStyle = Automatic;
+					};
+					C02417A2AB649691E852F0BA = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EA10CE7ADA43309580D10D42 /* Build configuration list for PBXProject "OneDot" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B0795C9ABDEA4F9DFA71A290;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6A25AB1A044F2CD35F23F806 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F3FE6FE9EA33DCB08D215635 /* OneDotCore_macOS */,
+				E5C14CD193304DE22C899DC6 /* OneDotCore_iOS */,
+				62D3F1846EEFA609AE500A94 /* OneDotMac */,
+				03451CBC225DBD04CBB5CB58 /* OneDotPacketTunnel */,
+				C02417A2AB649691E852F0BA /* OneDotIOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		045AB3CCB7A16E1C61ED407C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59FA3D16855F38020D64BEA0 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1055FDCE32703A654FDED191 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0741A044D94F23DA8ECBD0A1 /* OneDotIOSApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2D49099F89F87BE9074B3811 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09BBF492DBAA0BECC64B2803 /* MacEngineViewModel.swift in Sources */,
+				276ACBE208B923FA5E88FBAA /* OneDotMacApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D94171827F672FC2B4DFCD7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66DB2114F652E9C0F6595584 /* PacketTunnelProvider.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1F6BCB3DB0FA620219F7429 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C6E5C5AACB2A8DB401D7A60 /* CloudflareServices.swift in Sources */,
+				FF4B6495990B5AC42E743326 /* LocalDPIProxyServer.swift in Sources */,
+				DAA8B9D1341D1960F3A171D9 /* Models.swift in Sources */,
+				BF750248E6BD3C8DBD345B49 /* OneSwitchUI.swift in Sources */,
+				DC9E748FDC33D3FEFBD71AB2 /* TLSClientHelloSplitter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1A1B065F17CCF7C21D9F8F7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8547D2290A35D4C02EAE2B39 /* CloudflareServices.swift in Sources */,
+				03E1AF84C813E86874C912C7 /* LocalDPIProxyServer.swift in Sources */,
+				AE1DD9A30FBFB33A3E72F603 /* Models.swift in Sources */,
+				4D92A59B228F031B5D3B417B /* OneSwitchUI.swift in Sources */,
+				9B2A6BAB7C41421B04AA18D0 /* TLSClientHelloSplitter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6C0CFF58B8205470D8862C24 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 03451CBC225DBD04CBB5CB58 /* OneDotPacketTunnel */;
+			targetProxy = 980E13C8846BC00B031CB693 /* PBXContainerItemProxy */;
+		};
+		7F4479DAC839408D4300F63F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E5C14CD193304DE22C899DC6 /* OneDotCore_iOS */;
+			targetProxy = 21DCA88CE7F2CC6FC1B80660 /* PBXContainerItemProxy */;
+		};
+		DB9C2C9811A001331C5BA772 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E5C14CD193304DE22C899DC6 /* OneDotCore_iOS */;
+			targetProxy = 047D5721ED4C6C746EF2F261 /* PBXContainerItemProxy */;
+		};
+		E756E1036E7E122E3654165D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F3FE6FE9EA33DCB08D215635 /* OneDotCore_macOS */;
+			targetProxy = 0E721810DB7B3CF8BC0EB8E5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		07E0704EC07294B0749F2925 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.core.macos;
+				PRODUCT_MODULE_NAME = OneDotCore;
+				PRODUCT_NAME = OneDotCore;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		1F8CA4C086FFF6DE8D9030B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		20B36537468CBACFAA04EE99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		389699A940826B2E311B2632 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = "Resources/OneDotMac-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.macos;
+				PRODUCT_NAME = OneDot;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		55CDEA89002F19A6269BC503 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.core.ios;
+				PRODUCT_MODULE_NAME = OneDotCore;
+				PRODUCT_NAME = OneDotCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		8A51116CCCE79E2D9783DE10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Resources/PacketTunnel-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.ios.tunnel;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8CFBC73324267488B65D6712 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Resources/OneDotIOS-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1D37E29EB9BC55B8FC0B7C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.core.ios;
+				PRODUCT_MODULE_NAME = OneDotCore;
+				PRODUCT_NAME = OneDotCore;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		B7732AC5C1812C59029376A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Resources/PacketTunnel-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.ios.tunnel;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CCC512B7D7B1197CD9F1480B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = "Resources/OneDotIOS-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.ios;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D9D797D5B85A87B02DC687D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_FILE = "Resources/OneDotMac-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.macos;
+				PRODUCT_NAME = OneDot;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		DB9CC8C47B32D1190BE12AF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.shivam098.onedot.core.macos;
+				PRODUCT_MODULE_NAME = OneDotCore;
+				PRODUCT_NAME = OneDotCore;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0C5D98C2C58D0C8DB7B797E1 /* Build configuration list for PBXNativeTarget "OneDotCore_macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB9CC8C47B32D1190BE12AF9 /* Debug */,
+				07E0704EC07294B0749F2925 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8C1E0DD07525DACCF70D6251 /* Build configuration list for PBXNativeTarget "OneDotMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				389699A940826B2E311B2632 /* Debug */,
+				D9D797D5B85A87B02DC687D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A30F84F7116C85690FAE2AA5 /* Build configuration list for PBXNativeTarget "OneDotPacketTunnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7732AC5C1812C59029376A1 /* Debug */,
+				8A51116CCCE79E2D9783DE10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF891E27D535976339B84D4F /* Build configuration list for PBXNativeTarget "OneDotIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CFBC73324267488B65D6712 /* Debug */,
+				CCC512B7D7B1197CD9F1480B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DAB1A4447FA0ECAA7A3581E8 /* Build configuration list for PBXNativeTarget "OneDotCore_iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55CDEA89002F19A6269BC503 /* Debug */,
+				A1D37E29EB9BC55B8FC0B7C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EA10CE7ADA43309580D10D42 /* Build configuration list for PBXProject "OneDot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F8CA4C086FFF6DE8D9030B1 /* Debug */,
+				20B36537468CBACFAA04EE99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4141B91BF3074A8E8A96D6C8 /* Project object */;
+}

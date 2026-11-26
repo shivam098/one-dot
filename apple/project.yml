@@ -1,0 +1,106 @@
+name: OneDot
+options:
+  bundleIdPrefix: io.github.shivam098.onedot
+  deploymentTarget:
+    macOS: "14.0"
+    iOS: "17.0"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  OneDotCore_macOS:
+    type: framework
+    platform: macOS
+    sources:
+      - path: Sources/OneDotCore
+    settings:
+      base:
+        PRODUCT_NAME: OneDotCore
+        PRODUCT_MODULE_NAME: OneDotCore
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.core.macos
+        GENERATE_INFOPLIST_FILE: YES
+        DEFINES_MODULE: YES
+
+  OneDotCore_iOS:
+    type: framework
+    platform: iOS
+    sources:
+      - path: Sources/OneDotCore
+    settings:
+      base:
+        PRODUCT_NAME: OneDotCore
+        PRODUCT_MODULE_NAME: OneDotCore
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.core.ios
+        GENERATE_INFOPLIST_FILE: YES
+        DEFINES_MODULE: YES
+
+  OneDotMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/OneDotMac
+      - path: Resources/AppIcon.icns
+        buildPhase: resources
+    dependencies:
+      - target: OneDotCore_macOS
+    info:
+      path: Resources/OneDotMac-Info.plist
+      properties:
+        CFBundleDisplayName: OneDot
+        CFBundleIconFile: AppIcon
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "$(MACOSX_DEPLOYMENT_TARGET)"
+        NSHighResolutionCapable: true
+    settings:
+      base:
+        PRODUCT_NAME: OneDot
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.macos
+        ENABLE_APP_SANDBOX: NO
+        CODE_SIGN_STYLE: Automatic
+
+  OneDotPacketTunnel:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Sources/OneDotPacketTunnel
+    dependencies:
+      - target: OneDotCore_iOS
+        embed: false
+      - sdk: NetworkExtension.framework
+    info:
+      path: Resources/PacketTunnel-Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.ios.tunnel
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: YES
+
+  OneDotIOS:
+    type: application
+    platform: iOS
+    productName: OneDot
+    sources:
+      - path: Sources/OneDotIOS
+    dependencies:
+      - target: OneDotCore_iOS
+      - target: OneDotPacketTunnel
+      - sdk: NetworkExtension.framework
+    info:
+      path: Resources/OneDotIOS-Info.plist
+      properties:
+        CFBundleDisplayName: OneDot
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.ios
+        CODE_SIGN_STYLE: Automatic
