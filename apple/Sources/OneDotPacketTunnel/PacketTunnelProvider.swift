@@ -1,5 +1,5 @@
 import Foundation
-import NetworkExtension
+@preconcurrency import NetworkExtension
 import OneDotCore
 
 final class PacketTunnelProvider: NEPacketTunnelProvider, @unchecked Sendable {
