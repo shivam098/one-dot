@@ -653,6 +653,7 @@
 		8A51116CCCE79E2D9783DE10 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Resources/OneDotPacketTunnel.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = "Resources/PacketTunnel-Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -671,6 +672,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Resources/OneDotIOS.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = "Resources/OneDotIOS-Info.plist";
@@ -712,6 +714,7 @@
 		B7732AC5C1812C59029376A1 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Resources/OneDotPacketTunnel.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = "Resources/PacketTunnel-Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -730,6 +733,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Resources/OneDotIOS.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = "Resources/OneDotIOS-Info.plist";

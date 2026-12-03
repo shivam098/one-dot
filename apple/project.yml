@@ -75,6 +75,17 @@ targets:
       - sdk: NetworkExtension.framework
     info:
       path: Resources/PacketTunnel-Info.plist
+      properties:
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.networkextension.packet-tunnel
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).PacketTunnelProvider
+    entitlements:
+      path: Resources/OneDotPacketTunnel.entitlements
+      properties:
+        com.apple.developer.networking.networkextension:
+          - packet-tunnel-provider
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.ios.tunnel
@@ -100,6 +111,12 @@ targets:
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+    entitlements:
+      path: Resources/OneDotIOS.entitlements
+      properties:
+        com.apple.developer.networking.networkextension:
+          - packet-tunnel-provider
+          - dns-settings
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.ios
