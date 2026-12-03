@@ -35,13 +35,15 @@ Also includes **1.1.1.1 for Families** modes out of the box:
 ├── apple/                   # Shared Swift 6 package + XcodeGen project for macOS & iOS
 │   ├── Sources/OneDotCore/  # Shared models, SwiftUI 1-Switch components, SNI splitter, DoH/WARP client
 │   ├── Sources/OneDotMac/   # Native macOS Menu Bar + Window app
-│   ├── Sources/OneDotIOS/   # Native iOS 1-Switch app (NEDNSSettingsManager + NETunnelProviderManager)
-│   └── Sources/OneDotPacketTunnel/ # iOS NEPacketTunnelProvider extension
+│   ├── Sources/OneDotIOS/   # Native iOS app, built as OneDotIOS (1-Switch VPN, paid team) and OneDotIOSFree (free team)
+│   └── Sources/OneDotPacketTunnel/ # iOS NEPacketTunnelProvider extension (OneDotIOS only)
 ├── android/                 # Native Kotlin + Jetpack Compose Android app
 │   └── app/src/main/java/io/github/shivam098/onedot/
 │       ├── MainActivity.kt  # Compose 1-Switch UI + live Cloudflare trace telemetry
 │       ├── net/             # IP-pinned DoH, WARP registrar, TLS SNI splitter, IPv4/UDP DNS codec
 │       └── vpn/             # Android VpnService (GoBackend WireGuard + TUN DoH + protected DPI proxy + QS Tile)
+├── docs/
+│   └── ios.md               # Running OneDot on an iPhone with a free or paid Apple team
 └── scripts/
     └── package-macos.sh     # Builds, embeds helper daemon, codesigns, and installs OneDot.app
 ```
@@ -96,11 +98,20 @@ Includes:
 
 ---
 
-### 3. iOS (`OneDotIOS`)
+### 3. iOS (`OneDotIOS` and `OneDotIOSFree`)
 
-1. Open `apple/OneDot.xcodeproj` in Xcode (or run `cd apple && xcodegen generate`).
-2. Select the **`OneDotIOS`** scheme, set your Apple ID Development Team under *Signing & Capabilities*, and run on your iPhone/iPad.
-3. **Working without a paid Apple Developer account?** Tap **Share WARP `.conf`** inside the app to open a freshly registered Cloudflare WARP tunnel directly in the free App Store [WireGuard app](https://apps.apple.com/us/app/wireguard/id1441195209), or install the generated `.mobileconfig` profile for system-wide `1.1.1.1` Encrypted DoH.
+The iPhone app comes in two builds of the same code. [docs/ios.md](docs/ios.md) has step-by-step setup for both.
+
+| Scheme | Bundle ID | Signing | What you get |
+|---|---|---|---|
+| `OneDotIOSFree` | `io.github.shivam098.onedot.ios.free` | Free Apple ID (Personal Team) | **1.1.1.1 with WARP** as a `.conf` for the free [WireGuard app](https://apps.apple.com/us/app/wireguard/id1441195209), and a system-wide **1.1.1.1 Encrypted DNS** `.mobileconfig` profile |
+| `OneDotIOS` | `io.github.shivam098.onedot.ios` (+ `.tunnel` extension) | Paid [Apple Developer Program](https://developer.apple.com/programs/) membership | The in-app 1-Switch VPN (packet tunnel + encrypted DNS settings), plus both options above |
+
+1. Open `apple/OneDot.xcodeproj` in Xcode. It's generated from `apple/project.yml`; after editing that file, run `cd apple && xcodegen generate`.
+2. **No paid Apple Developer account?** Select the **`OneDotIOSFree`** scheme, set your Personal Team under *Signing & Capabilities*, and run it on your iPhone. Apple doesn't give free teams the Network Extension capability, so this build leaves out the in-app VPN switch. It leads with **Create WARP config** → **Share to WireGuard…** and **Create DNS profile** → **Save profile…** instead. Free-team installs stop opening after 7 days; run from Xcode again to renew.
+3. **With a paid membership**, select the **`OneDotIOS`** scheme and set your team on both the `OneDotIOS` and `OneDotPacketTunnel` targets. The in-app VPN switch needs this build.
+
+Network Extensions don't run in the iOS Simulator, so there both builds show only the WireGuard and DNS profile options.
 
 ---
 
