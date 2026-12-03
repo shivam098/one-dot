@@ -5,7 +5,20 @@ import OneDotCore
 final class PacketTunnelProvider: NEPacketTunnelProvider, @unchecked Sendable {
     private var proxyServer: LocalDPIProxyServer?
 
+    // Swift 6.2+ imports NetworkExtension's completion-handler methods as `nonisolated(nonsending)`
+    // async methods. The override has to run in its caller's isolation too; a plain (`@concurrent`)
+    // override would send the non-Sendable `options` dictionary to another executor.
+#if compiler(>=6.2)
+    override nonisolated(nonsending) func startTunnel(options: [String: NSObject]? = nil) async throws {
+        try await startLocalProxyTunnel()
+    }
+#else
     override func startTunnel(options: [String: NSObject]? = nil) async throws {
+        try await startLocalProxyTunnel()
+    }
+#endif
+
+    private func startLocalProxyTunnel() async throws {
         let proto = protocolConfiguration as? NETunnelProviderProtocol
         let cfg = proto?.providerConfiguration ?? [:]
         let modeRaw = (cfg["mode"] as? String) ?? BypassMode.dpi.rawValue
