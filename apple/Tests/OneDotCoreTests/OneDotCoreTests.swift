@@ -74,4 +74,27 @@ struct OneDotCoreTests {
         #expect(conf.contains("Endpoint = 162.159.192.1:2408"))
         #expect(conf.contains("DNS = 1.1.1.1, 1.0.0.1"))
     }
+
+    @Test("Offers the in-app tunnel only with an embedded packet tunnel extension outside the Simulator")
+    func inAppTunnelAvailability() {
+        let tunnel: [String: Any] = [
+            "CFBundleIdentifier": "io.github.shivam098.onedot.ios.tunnel",
+            "NSExtension": ["NSExtensionPointIdentifier": "com.apple.networkextension.packet-tunnel"]
+        ]
+        let widget: [String: Any] = [
+            "CFBundleIdentifier": "io.github.shivam098.onedot.ios.widget",
+            "NSExtension": ["NSExtensionPointIdentifier": "com.apple.widgetkit-extension"]
+        ]
+
+        // Free Personal Team build: nothing, or no packet tunnel, embedded.
+        #expect(InAppTunnelAvailability.evaluate(embeddedExtensionInfo: [], isSimulator: false) == .unavailable(.extensionNotEmbedded))
+        #expect(InAppTunnelAvailability.evaluate(embeddedExtensionInfo: [widget], isSimulator: false) == .unavailable(.extensionNotEmbedded))
+        // Full build in the Simulator, where Network Extension providers don't run.
+        #expect(InAppTunnelAvailability.evaluate(embeddedExtensionInfo: [tunnel], isSimulator: true) == .unavailable(.simulator))
+        // Full build on a device: the provider bundle ID comes from the embedded extension.
+        #expect(
+            InAppTunnelAvailability.evaluate(embeddedExtensionInfo: [widget, tunnel], isSimulator: false)
+                == .available(providerBundleIdentifier: "io.github.shivam098.onedot.ios.tunnel")
+        )
+    }
 }

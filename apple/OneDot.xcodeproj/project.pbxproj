@@ -15,9 +15,11 @@
 		1365966500193F970D8AF0D9 /* OneDotCore_iOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */; };
 		1B65FA26DA4346EBC43BF149 /* OneDotCore_macOS.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = ED204AB8C15FE8B50B05DEE8 /* OneDotCore_macOS.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		276ACBE208B923FA5E88FBAA /* OneDotMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3135486702B5A5E1392FA8B4 /* OneDotMacApp.swift */; };
+		294B5D3B3BC3E7D7799A6165 /* InAppTunnelAvailability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77B619F6A0F55FC3EC4F62B1 /* InAppTunnelAvailability.swift */; };
 		37DE1F8F85EF43DCD7B58764 /* OneDotCore_iOS.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		38A6A3F6269DF3DB61F54733 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B27E76DE30048DA9313C94F0 /* NetworkExtension.framework */; };
 		3C6E5C5AACB2A8DB401D7A60 /* CloudflareServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF46A2F5DB0DD13F18B2EDF0 /* CloudflareServices.swift */; };
+		3CD4E1004106703368E581FF /* InAppTunnelAvailability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77B619F6A0F55FC3EC4F62B1 /* InAppTunnelAvailability.swift */; };
 		4D92A59B228F031B5D3B417B /* OneSwitchUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD81D896D03E7589199FE54 /* OneSwitchUI.swift */; };
 		59FA3D16855F38020D64BEA0 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 1F5D78072485A0610E3B8A60 /* AppIcon.icns */; };
 		66DB2114F652E9C0F6595584 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EC0FD7604A4AEBD98F2FC36 /* PacketTunnelProvider.swift */; };
@@ -109,6 +111,7 @@
 		4C2450342088B5A7F5E9B728 /* MacEngineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacEngineViewModel.swift; sourceTree = "<group>"; };
 		5F56805054523DF5A0932D33 /* OneDotIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneDotIOSApp.swift; sourceTree = "<group>"; };
 		72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = OneDotCore_iOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		77B619F6A0F55FC3EC4F62B1 /* InAppTunnelAvailability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InAppTunnelAvailability.swift; sourceTree = "<group>"; };
 		83CE7A0D64C2C6F2D41CD27B /* OneDotMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OneDotMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		923C9FE60561F32EF2C14F69 /* TLSClientHelloSplitter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TLSClientHelloSplitter.swift; sourceTree = "<group>"; };
 		B27E76DE30048DA9313C94F0 /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
@@ -181,6 +184,7 @@
 			isa = PBXGroup;
 			children = (
 				BF46A2F5DB0DD13F18B2EDF0 /* CloudflareServices.swift */,
+				77B619F6A0F55FC3EC4F62B1 /* InAppTunnelAvailability.swift */,
 				31FEDEC39854FC228E89EEB8 /* LocalDPIProxyServer.swift */,
 				254F204D0A1083A15C064EEC /* Models.swift */,
 				CCD81D896D03E7589199FE54 /* OneSwitchUI.swift */,
@@ -414,6 +418,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				3C6E5C5AACB2A8DB401D7A60 /* CloudflareServices.swift in Sources */,
+				294B5D3B3BC3E7D7799A6165 /* InAppTunnelAvailability.swift in Sources */,
 				FF4B6495990B5AC42E743326 /* LocalDPIProxyServer.swift in Sources */,
 				DAA8B9D1341D1960F3A171D9 /* Models.swift in Sources */,
 				BF750248E6BD3C8DBD345B49 /* OneSwitchUI.swift in Sources */,
@@ -426,6 +431,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				8547D2290A35D4C02EAE2B39 /* CloudflareServices.swift in Sources */,
+				3CD4E1004106703368E581FF /* InAppTunnelAvailability.swift in Sources */,
 				03E1AF84C813E86874C912C7 /* LocalDPIProxyServer.swift in Sources */,
 				AE1DD9A30FBFB33A3E72F603 /* Models.swift in Sources */,
 				4D92A59B228F031B5D3B417B /* OneSwitchUI.swift in Sources */,
