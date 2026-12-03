@@ -35,6 +35,7 @@ jobs:
         run: |
           xcodebuild -project OneDot.xcodeproj -scheme OneDotMac -configuration Release CODE_SIGNING_ALLOWED=NO build
           xcodebuild -project OneDot.xcodeproj -scheme OneDotIOS -sdk iphoneos -configuration Release CODE_SIGNING_ALLOWED=NO build
+          xcodebuild -project OneDot.xcodeproj -scheme OneDotIOSFree -sdk iphoneos -configuration Release CODE_SIGNING_ALLOWED=NO build
 
   android:
     name: Android (Kotlin + WireGuard + Compose)

@@ -75,6 +75,17 @@ targets:
       - sdk: NetworkExtension.framework
     info:
       path: Resources/PacketTunnel-Info.plist
+      properties:
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.networkextension.packet-tunnel
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).PacketTunnelProvider
+    entitlements:
+      path: Resources/OneDotPacketTunnel.entitlements
+      properties:
+        com.apple.developer.networking.networkextension:
+          - packet-tunnel-provider
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.ios.tunnel
@@ -100,7 +111,38 @@ targets:
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+    entitlements:
+      path: Resources/OneDotIOS.entitlements
+      properties:
+        com.apple.developer.networking.networkextension:
+          - packet-tunnel-provider
+          - dns-settings
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.ios
+        CODE_SIGN_STYLE: Automatic
+
+  # Installable with a free Apple Personal Team: no packet tunnel extension and no Network Extension
+  # entitlements, which Apple only grants to paid Apple Developer Program teams. The app detects that
+  # the in-app tunnel is missing and leads with the WireGuard .conf and encrypted DNS profile options.
+  OneDotIOSFree:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/OneDotIOS
+    dependencies:
+      - target: OneDotCore_iOS
+      - sdk: NetworkExtension.framework
+    info:
+      path: Resources/OneDotIOSFree-Info.plist
+      properties:
+        CFBundleDisplayName: OneDot Free
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.shivam098.onedot.ios.free
         CODE_SIGN_STYLE: Automatic
