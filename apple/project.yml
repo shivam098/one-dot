@@ -98,6 +98,10 @@ targets:
     productName: OneDot
     sources:
       - path: Sources/OneDotIOS
+      - path: Resources/OneDotIOS.xcassets
+        buildPhase: resources
+      - path: Resources/OneDotIOS/PrivacyInfo.xcprivacy
+        buildPhase: resources
     dependencies:
       - target: OneDotCore_iOS
       - target: OneDotPacketTunnel
@@ -111,6 +115,11 @@ targets:
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
     entitlements:
       path: Resources/OneDotIOS.entitlements
       properties:

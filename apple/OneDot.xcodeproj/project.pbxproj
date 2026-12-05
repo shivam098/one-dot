@@ -21,12 +21,14 @@
 		38A6A3F6269DF3DB61F54733 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B27E76DE30048DA9313C94F0 /* NetworkExtension.framework */; };
 		3C6E5C5AACB2A8DB401D7A60 /* CloudflareServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF46A2F5DB0DD13F18B2EDF0 /* CloudflareServices.swift */; };
 		3CD4E1004106703368E581FF /* InAppTunnelAvailability.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77B619F6A0F55FC3EC4F62B1 /* InAppTunnelAvailability.swift */; };
+		4249F7B2EA3E6D926CC7B984 /* OneDotIOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4B916E2476A872C174BD5814 /* OneDotIOS.xcassets */; };
 		438204745DF5769DA07A8A82 /* OneDotCore_iOS.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		4D92A59B228F031B5D3B417B /* OneSwitchUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD81D896D03E7589199FE54 /* OneSwitchUI.swift */; };
 		59FA3D16855F38020D64BEA0 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 1F5D78072485A0610E3B8A60 /* AppIcon.icns */; };
 		66DB2114F652E9C0F6595584 /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EC0FD7604A4AEBD98F2FC36 /* PacketTunnelProvider.swift */; };
 		6BAAB3A17AEABE70FDCDDC6D /* OneDotIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F56805054523DF5A0932D33 /* OneDotIOSApp.swift */; };
 		6C193CE81E35DA20C7D0FC20 /* OneDotPacketTunnel.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 47B178A21696461D207D6C77 /* OneDotPacketTunnel.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7F95ADA8763366CF1B21A5E5 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 42935C10733855F09294034C /* PrivacyInfo.xcprivacy */; };
 		8547D2290A35D4C02EAE2B39 /* CloudflareServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF46A2F5DB0DD13F18B2EDF0 /* CloudflareServices.swift */; };
 		8D3C784D548A05830019F347 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B27E76DE30048DA9313C94F0 /* NetworkExtension.framework */; };
 		951E0975EB2878515A08B811 /* OneDotCore_macOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ED204AB8C15FE8B50B05DEE8 /* OneDotCore_macOS.framework */; };
@@ -130,7 +132,9 @@
 		2EC0FD7604A4AEBD98F2FC36 /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
 		3135486702B5A5E1392FA8B4 /* OneDotMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneDotMacApp.swift; sourceTree = "<group>"; };
 		31FEDEC39854FC228E89EEB8 /* LocalDPIProxyServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDPIProxyServer.swift; sourceTree = "<group>"; };
+		42935C10733855F09294034C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		47B178A21696461D207D6C77 /* OneDotPacketTunnel.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = OneDotPacketTunnel.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B916E2476A872C174BD5814 /* OneDotIOS.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = OneDotIOS.xcassets; sourceTree = "<group>"; };
 		4C2450342088B5A7F5E9B728 /* MacEngineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacEngineViewModel.swift; sourceTree = "<group>"; };
 		5F56805054523DF5A0932D33 /* OneDotIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneDotIOSApp.swift; sourceTree = "<group>"; };
 		72847A15B593D91DBD80D8D3 /* OneDotCore_iOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = OneDotCore_iOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -192,6 +196,15 @@
 			path = Sources/OneDotPacketTunnel;
 			sourceTree = "<group>";
 		};
+		28ABCB47243EACA6E3B7268F /* OneDotIOS */ = {
+			isa = PBXGroup;
+			children = (
+				5F56805054523DF5A0932D33 /* OneDotIOSApp.swift */,
+			);
+			name = OneDotIOS;
+			path = Sources/OneDotIOS;
+			sourceTree = "<group>";
+		};
 		6A25AB1A044F2CD35F23F806 /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -231,6 +244,7 @@
 			isa = PBXGroup;
 			children = (
 				1F5D78072485A0610E3B8A60 /* AppIcon.icns */,
+				4B916E2476A872C174BD5814 /* OneDotIOS.xcassets */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -240,6 +254,7 @@
 			children = (
 				80E9FA0C3D4CCB989E1E2AD2 /* OneDotCore */,
 				E7942F1C84F48557CE30E112 /* OneDotIOS */,
+				28ABCB47243EACA6E3B7268F /* OneDotIOS */,
 				EF8DA0A29F36DFB998BBA5DB /* OneDotMac */,
 				0A76C2051DCDBDE0D5100D88 /* OneDotPacketTunnel */,
 				A14AFB329FA83768EDE4EDA0 /* Resources */,
@@ -251,10 +266,10 @@
 		E7942F1C84F48557CE30E112 /* OneDotIOS */ = {
 			isa = PBXGroup;
 			children = (
-				5F56805054523DF5A0932D33 /* OneDotIOSApp.swift */,
+				42935C10733855F09294034C /* PrivacyInfo.xcprivacy */,
 			);
 			name = OneDotIOS;
-			path = Sources/OneDotIOS;
+			path = Resources/OneDotIOS;
 			sourceTree = "<group>";
 		};
 		EF8DA0A29F36DFB998BBA5DB /* OneDotMac */ = {
@@ -315,6 +330,7 @@
 			buildConfigurationList = CF891E27D535976339B84D4F /* Build configuration list for PBXNativeTarget "OneDotIOS" */;
 			buildPhases = (
 				1055FDCE32703A654FDED191 /* Sources */,
+				817BDD98E204660EBC66959D /* Resources */,
 				8DF9EC08FF5214FEFA76A994 /* Frameworks */,
 				8407A251BDC831FA875D01DA /* Embed Foundation Extensions */,
 				C4A64DA56922D6ECFCC4EF33 /* Embed Frameworks */,
@@ -439,6 +455,15 @@
 			buildActionMask = 2147483647;
 			files = (
 				59FA3D16855F38020D64BEA0 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		817BDD98E204660EBC66959D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4249F7B2EA3E6D926CC7B984 /* OneDotIOS.xcassets in Resources */,
+				7F95ADA8763366CF1B21A5E5 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
