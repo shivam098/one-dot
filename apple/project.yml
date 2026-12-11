@@ -76,7 +76,9 @@ targets:
     info:
       path: Resources/PacketTunnel-Info.plist
       properties:
-        CFBundleShortVersionString: "1.0.0"
+        CFBundleDisplayName: OneDot
+        # Must match the OneDotIOS app's version and build number.
+        CFBundleShortVersionString: "1.0"
         CFBundleVersion: "1"
         NSExtension:
           NSExtensionPointIdentifier: com.apple.networkextension.packet-tunnel
@@ -110,8 +112,12 @@ targets:
       path: Resources/OneDotIOS-Info.plist
       properties:
         CFBundleDisplayName: OneDot
-        CFBundleShortVersionString: "1.0.0"
+        CFBundleShortVersionString: "1.0"
         CFBundleVersion: "1"
+        # Only encryption built into iOS: HTTPS via URLSession, DNS over HTTPS via NEDNSOverHTTPSSettings
+        # and NEDNSSettingsManager, and CryptoKit for the WARP key pair. Set this to true if the app or the
+        # tunnel ever bundles its own cryptography, such as a WireGuard implementation.
+        ITSAppUsesNonExemptEncryption: false
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait

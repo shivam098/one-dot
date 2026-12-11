@@ -121,6 +121,28 @@ new one. If you have more than one DNS profile or DNS app, choose which one is u
 
 OneDot and OneDot Free have different bundle IDs, so they can be installed side by side.
 
+## TestFlight (internal testing)
+
+The full build can go to TestFlight for the internal testers on your team. It can't be released on
+the App Store from an individual developer account: App Review guideline 5.4 requires VPN apps to
+come from developers enrolled as an organization.
+
+- The app and its tunnel extension are version 1.0, build 1. Before each new upload, raise
+  `CFBundleVersion` for both `OneDotIOS` and `OneDotPacketTunnel` in `project.yml`; they must match.
+- `ITSAppUsesNonExemptEncryption` is `NO`, so App Store Connect doesn't ask the encryption questions
+  for each build. OneDot only uses encryption built into iOS: HTTPS through `URLSession`, DNS over
+  HTTPS through `NEDNSOverHTTPSSettings` and `NEDNSSettingsManager`, and CryptoKit to create the WARP
+  key pair. WireGuard itself runs in the separate WireGuard app. If OneDot ever bundles its own
+  cryptography, such as WireGuard in the packet tunnel, set the key to `YES` and answer the export
+  compliance questions again.
+- Create the app in App Store Connect with the bundle ID `io.github.shivam098.onedot.ios` before
+  the first upload.
+
+Archive the **OneDotIOS** scheme (**Product → Archive**), then choose **Distribute App → TestFlight
+Internal Only**. With automatic signing, Xcode creates App Store provisioning profiles with the
+Network Extension capability for both the app and the tunnel. Archiving with automatic signing needs
+a development profile, so the team needs at least one registered device.
+
 ## Simulator
 
 Network Extensions don't run in the iOS Simulator, so both builds show only the WireGuard and DNS
