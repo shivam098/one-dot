@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · OneDot</title>
+  <style>
+    :root { color-scheme: light dark; font: 110%/1.6 system-ui, sans-serif; }
+    body { max-width: 44rem; margin: auto; padding: 1.5rem 1.25rem 3rem; }
+    h1, h2 { line-height: 1.2; } h2 { margin-top: 2rem; }
+    nav { margin-bottom: 2rem; } a { text-underline-offset: .15em; }
+  </style>
+</head>
+<body>
+<header><strong>OneDot</strong><nav aria-label="Product pages">Privacy policy · <a href="../support/">Support</a></nav></header>
+<main>
+  <h1>Privacy policy</h1>
+  <p>Effective <time datetime="2026-12-11">December 11, 2026</time>. This policy covers OneDot for iPhone, these web pages and email support.</p>
+  <h2>No OneDot servers</h2>
+  <p>OneDot has no accounts, advertising or analytics, and its publisher runs no servers for it. The app doesn’t keep a record of the websites you visit. It connects you to Cloudflare services as described below; Cloudflare is a separate company with its own privacy policies.</p>
+  <h2>Encrypted DNS</h2>
+  <p>When OneDot is on, or when you install its DNS profile, your iPhone sends its DNS lookups (the names of the websites and services it connects to) encrypted with DNS over HTTPS to the Cloudflare resolver you pick under <strong>1.1.1.1 for Families</strong>: 1.1.1.1 (Standard), 1.1.1.2 (Block Malware) or 1.1.1.3 (Malware + Adult). Cloudflare receives these lookups and your IP address. See Cloudflare’s <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">1.1.1.1 resolver privacy commitments</a>.</p>
+  <h2>Fast DPI Bypass</h2>
+  <p>In <strong>Fast DPI Bypass + 1.1.1.1</strong> and <strong>1.1.1.1 with WARP</strong> modes, the switch starts a VPN configuration that stays on your iPhone. iOS sends your web connections through a small proxy that runs inside OneDot. The proxy splits the first message of each secure connection so network filters can’t read the website’s name, then connects directly to the website. It doesn’t decrypt your traffic.</p>
+  <h2>1.1.1.1 with WARP</h2>
+  <p>The first time you create a WARP config, OneDot registers a free WARP device with Cloudflare. It sends Cloudflare a newly generated WireGuard public key, a random identifier, the label “OneDot-iOS”, the language “en-US” and the current time. Cloudflare returns the WARP device’s details. OneDot saves them on your iPhone, including the device’s private key, and reuses them until you delete the app. When you switch the config on in the WireGuard app, your internet traffic passes through Cloudflare’s network. See Cloudflare’s <a href="https://www.cloudflare.com/application/privacypolicy/">Application Privacy Policy</a>. The <a href="https://www.wireguard.com/">WireGuard</a> app runs that tunnel and is made by a separate developer.</p>
+  <h2>Files you create</h2>
+  <p><strong>Create WARP config</strong> and <strong>Create DNS profile</strong> make a file only when you tap them, and it goes only where you send it, such as WireGuard, Files or Settings. The WARP config contains your WARP device’s private key. Treat it like a password.</p>
+  <h2>Connection check</h2>
+  <p><strong>Check your connection</strong> asks Cloudflare at 1.1.1.1 whether you’re using WARP and which Cloudflare location you reached. As with any web request, Cloudflare sees your IP address.</p>
+  <h2>This website and support email</h2>
+  <p>GitHub Pages hosts these pages. GitHub logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. These pages do not include analytics scripts or forms.</p>
+  <p>For a privacy question or help with a support message, email the publisher at <a href="mailto:imshivam125@gmail.com">imshivam125@gmail.com</a>. Email is optional. Your email service and Gmail handle the message; the publisher receives your sender address, message and any attachments you include, so they can respond. Please do not send your WARP config file; it contains a private key.</p>
+</main>
+</body>
+</html>
