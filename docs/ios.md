@@ -170,4 +170,5 @@ xcodebuild -project OneDot.xcodeproj -scheme OneDotIOSFree -sdk iphoneos -config
 - The DNS profile is unsigned, and the profiles for the three filters share the same payload UUIDs.
 - The WARP device's keys are stored in the app's preferences inside its sandbox, and the last
   generated `.conf` is kept in the app's temporary folder.
-- There's no app icon yet.
+- OneDot Free has no app icon yet. The full build's icon (with dark and tinted variants) is in
+  `apple/Resources/OneDotIOS.xcassets`.
