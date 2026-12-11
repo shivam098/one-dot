@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.700 --> 00:00:04.839
+Meet OneDot: private DNS and VPN protection for iPhone.
+
+00:00:05.517 --> 00:00:09.678
+On a real iPhone, one switch turns on OneDot's built-in VPN.
+
+00:00:09.728 --> 00:00:15.801
+The Simulator can't run VPN extensions, so this tour shows the two options that work without it.
+
+00:00:16.417 --> 00:00:20.717
+First, choose a 1.1.1.1 for Families filter.
+
+00:00:20.767 --> 00:00:24.660
+Block Malware stops known dangerous sites before they load.
+
+00:00:27.317 --> 00:00:33.801
+Option one: create a WARP config, and the free WireGuard app encrypts all of your traffic.
+
+00:00:34.417 --> 00:00:39.009
+Option two needs no extra app: create an encrypted DNS profile.
+
+00:00:39.059 --> 00:00:40.526
+Then save it to Files.
+
+00:00:51.283 --> 00:00:54.878
+Open the saved file, and iOS downloads the profile.
+
+00:00:58.950 --> 00:01:00.659
+Install it in Settings.
+
+00:01:09.287 --> 00:01:13.331
+From then on, every DNS lookup on this iPhone is encrypted.
+
+00:01:13.950 --> 00:01:17.673
+Back in OneDot, check your connection status at any time.
+
+00:01:22.500 --> 00:01:24.922
+OneDot. Private by default.
